@@ -14,8 +14,8 @@ using code to make life easier and more entertaining
 
 will be making more projects public soon :)
 
-♡ &nbsp;I'm currently working on **an AI agent that can recognize tone of a given sentence**  
-♡ &nbsp;I'm currently learning **about WebSockets and supporting concurrent web clients**  
+♡ &nbsp;I'm currently working on **a web-based vintage photobooth**  
+
 
 ### Tech Stack
 
