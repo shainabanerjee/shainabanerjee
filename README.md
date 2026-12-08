@@ -10,9 +10,9 @@
 
 ### About Me
 
-using code to make life easier and more entertaining
+♡ using code to make life easier and more entertaining
 
-will be making more projects public soon :)
+♡ will be making more projects public soon :)
 
 ♡ &nbsp;I'm currently working on **a web-based vintage photobooth**  
 
